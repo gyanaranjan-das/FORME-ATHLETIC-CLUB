@@ -1,5 +1,4 @@
 import { SectionWrapper } from '../layout/SectionWrapper';
-import { SectionLabel } from '../common/SectionLabel';
 import { SectionHeading } from '../common/SectionHeading';
 import { ContactForm } from '../ui/ContactForm';
 import { Reveal } from '../common/Reveal';
@@ -10,8 +9,7 @@ export function Contact({ selectedPlan }) {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
         {/* Left Heading & Supporting Info */}
         <div className="lg:col-span-5 space-y-8">
-          <div className="space-y-6">
-            <SectionLabel number="12" label="BOOK AN INTRO SESSION" />
+          <div>
             <SectionHeading>
               READY TO CHANGE YOUR{' '}
               <span className="font-editorial-italic font-normal">form?</span>

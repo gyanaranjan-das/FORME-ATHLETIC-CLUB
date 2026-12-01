@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useInView } from 'motion/react';
 import { SectionWrapper } from '../layout/SectionWrapper';
-import { SectionLabel } from '../common/SectionLabel';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 
 const METRICS = [
@@ -56,13 +55,6 @@ export function Statistics() {
   return (
     <SectionWrapper id="statistics" dark>
       <div className="space-y-12">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <SectionLabel number="08" label="BY THE NUMBERS" dark />
-          <span className="font-mono-label text-[11px] text-[#A5A49E]">
-            ILLUSTRATIVE CLUB BENCHMARKS
-          </span>
-        </div>
-
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-[#DFDED6]/15">
           {METRICS.map((metric, idx) => (
             <div

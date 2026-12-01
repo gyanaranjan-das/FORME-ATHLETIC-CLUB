@@ -15,21 +15,6 @@ export function Hero() {
       className="relative bg-[#F4F3EE] text-[#171916] border-b border-[#DFDED6] overflow-hidden"
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-16 pt-10 pb-14 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24">
-        {/* Top Metadata Bar */}
-        <motion.div
-          initial={prefersReducedMotion ? false : { opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-wrap items-center justify-between gap-4 border-b border-[#DFDED6] pb-4 mb-8 sm:mb-12"
-        >
-          <span className="font-mono-label text-[#777870]">
-            [01] FORME ATHLETIC CLUB — EST. 2026
-          </span>
-          <span className="font-mono-label text-[#777870] hidden sm:inline">
-            STRENGTH / CONDITIONING / MOBILITY
-          </span>
-        </motion.div>
-
         {/* Headline */}
         <div className="mb-8 sm:mb-12">
           <h1 className="text-display-xl font-bold uppercase tracking-tight text-[#171916]">

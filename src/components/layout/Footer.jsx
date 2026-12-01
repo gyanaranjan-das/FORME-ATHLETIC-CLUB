@@ -24,9 +24,6 @@ export function Footer() {
         {/* Oversized Closing Statement */}
         <Reveal>
           <div className="border-b border-[#DFDED6]/15 pb-14 sm:pb-20 mb-14 sm:mb-16">
-            <span className="font-mono-label text-[#C5F467] block mb-5">
-              [13] FORME ATHLETIC CLUB
-            </span>
             <h2 className="text-display-lg font-bold uppercase tracking-tight text-[#F4F3EE] max-w-5xl">
               MAKE MOVEMENT{' '}
               <span className="font-editorial-italic font-normal text-[#C5F467]">

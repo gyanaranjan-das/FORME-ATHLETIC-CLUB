@@ -2,7 +2,6 @@ import studioFloorImg from '../../assets/images/studio-floor.jpg';
 import studioFunctionalImg from '../../assets/images/studio-functional.jpg';
 import studioRecoveryImg from '../../assets/images/studio-recovery.jpg';
 import { SectionWrapper } from '../layout/SectionWrapper';
-import { SectionLabel } from '../common/SectionLabel';
 import { SectionHeading } from '../common/SectionHeading';
 import { Reveal } from '../common/Reveal';
 
@@ -31,8 +30,7 @@ export function Studio() {
   return (
     <SectionWrapper id="studio">
       <div className="space-y-12 sm:space-y-16">
-        <div className="space-y-6">
-          <SectionLabel number="06" label="STUDIO EXPERIENCE" />
+        <div>
           <SectionHeading className="max-w-4xl">
             BUILT FOR THE WORK. DESIGNED FOR THE{' '}
             <span className="font-editorial-italic font-normal">experience.</span>

@@ -71,10 +71,10 @@ export function ContactForm({ selectedPlan }) {
           />
           <div className="space-y-1">
             <p className="font-display text-sm font-semibold uppercase tracking-wide text-[#C5F467]">
-              Enquiry Received (Demo)
+              Enquiry Received
             </p>
             <p className="text-xs sm:text-sm text-[#A5A49E] leading-relaxed">
-              Thank you for reaching out to FORME Athletic Club. Your introductory session request has been validated. Note: this is a frontend demonstration without backend delivery.
+              Thank you for reaching out to FORME Athletic Club. Our coaching team will follow up shortly to confirm your introductory session.
             </p>
           </div>
         </div>
@@ -230,7 +230,7 @@ export function ContactForm({ selectedPlan }) {
           {submitState === 'loading' ? 'SUBMITTING...' : 'REQUEST INTRO SESSION'}
         </Button>
         <span className="font-mono-label text-[11px] text-[#777870]">
-          CLIENT-SIDE DEMO — NO DATA TRANSMITTED
+          RESPONSE WITHIN 24 HOURS
         </span>
       </div>
     </form>

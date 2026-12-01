@@ -1,5 +1,4 @@
 import { SectionWrapper } from '../layout/SectionWrapper';
-import { SectionLabel } from '../common/SectionLabel';
 import { SectionHeading } from '../common/SectionHeading';
 import { TrainerCard } from '../ui/TrainerCard';
 import { trainers } from '../../data/trainers';
@@ -9,8 +8,7 @@ export function Trainers() {
     <SectionWrapper id="coaches">
       <div className="space-y-12 sm:space-y-16">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div className="space-y-6">
-            <SectionLabel number="07" label="COACHING TEAM" />
+          <div>
             <SectionHeading className="max-w-3xl">
               LED BY SPECIALISTS IN{' '}
               <span className="font-editorial-italic font-normal">

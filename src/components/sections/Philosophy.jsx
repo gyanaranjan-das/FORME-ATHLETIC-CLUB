@@ -1,6 +1,5 @@
 import philosophyImg from '../../assets/images/philosophy-strength.jpg';
 import { SectionWrapper } from '../layout/SectionWrapper';
-import { SectionLabel } from '../common/SectionLabel';
 import { SectionHeading } from '../common/SectionHeading';
 import { Reveal } from '../common/Reveal';
 
@@ -26,8 +25,7 @@ export function Philosophy() {
   return (
     <SectionWrapper id="philosophy">
       <div className="space-y-12 sm:space-y-16">
-        <div className="space-y-6">
-          <SectionLabel number="04" label="PHILOSOPHY" />
+        <div>
           <SectionHeading className="max-w-4xl">
             MORE THAN FITNESS. A WAY OF MOVING THROUGH{' '}
             <span className="font-editorial-italic font-normal">life.</span>
