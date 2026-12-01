@@ -1,6 +1,6 @@
-import adrianImg from '../assets/images/trainer-adrian.png';
-import mayaImg from '../assets/images/trainer-maya.png';
-import ethanImg from '../assets/images/trainer-ethan.png';
+import adrianImg from '../assets/images/trainer-adrian.jpg';
+import mayaImg from '../assets/images/trainer-maya.jpg';
+import ethanImg from '../assets/images/trainer-ethan.jpg';
 
 export const trainers = [
   {

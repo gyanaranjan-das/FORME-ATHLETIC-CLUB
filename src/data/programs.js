@@ -1,7 +1,7 @@
-import strengthImg from '../assets/images/program-strength.png';
-import conditioningImg from '../assets/images/program-conditioning.png';
-import mobilityImg from '../assets/images/program-mobility.png';
-import personalImg from '../assets/images/program-personal.png';
+import strengthImg from '../assets/images/program-strength.jpg';
+import conditioningImg from '../assets/images/program-conditioning.jpg';
+import mobilityImg from '../assets/images/program-mobility.jpg';
+import personalImg from '../assets/images/program-personal.jpg';
 
 export const programs = [
   {
