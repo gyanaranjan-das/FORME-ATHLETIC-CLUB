@@ -1,3 +1,5 @@
+'use client';
+
 import { SectionWrapper } from '../layout/SectionWrapper';
 import { SectionHeading } from '../common/SectionHeading';
 import { MembershipCard } from '../ui/MembershipCard';

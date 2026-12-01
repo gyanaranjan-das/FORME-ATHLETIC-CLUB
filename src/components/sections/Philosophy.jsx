@@ -1,7 +1,10 @@
+'use client';
+
 import philosophyImg from '../../assets/images/philosophy-strength.jpg';
 import { SectionWrapper } from '../layout/SectionWrapper';
 import { SectionHeading } from '../common/SectionHeading';
 import { Reveal } from '../common/Reveal';
+import { ImageReveal } from '../common/ImageReveal';
 
 const PILLARS = [
   {
@@ -34,16 +37,16 @@ export function Philosophy() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Left Image */}
-          <Reveal className="lg:col-span-6">
+          <ImageReveal className="lg:col-span-6">
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2px] border border-[#DFDED6] bg-[#171916]">
               <img
-                src={philosophyImg}
+                src={typeof philosophyImg === 'string' ? philosophyImg : philosophyImg.src}
                 alt="Chalked hands gripping a matte black knurled barbell in directional studio light"
                 loading="lazy"
                 className="h-full w-full object-cover object-center transition-transform duration-700 hover:scale-105"
               />
             </div>
-          </Reveal>
+          </ImageReveal>
 
           {/* Right Editorial Copy + Three Pillars */}
           <div className="lg:col-span-6 space-y-10">

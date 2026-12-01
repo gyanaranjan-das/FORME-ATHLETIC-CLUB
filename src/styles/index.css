@@ -10,10 +10,10 @@
   --color-border: #DFDED6;
   --color-muted: #777870;
 
-  --font-display: "Space Grotesk", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, sans-serif;
-  --font-editorial: "Instrument Serif", Georgia, serif;
-  --font-mono: "IBM Plex Mono", monospace;
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+  --font-editorial: var(--font-instrument-serif), Georgia, serif;
+  --font-mono: var(--font-ibm-plex-mono), monospace;
 }
 
 @layer base {
@@ -42,7 +42,6 @@
   }
 }
 
-/* Custom utility classes for editorial typography */
 .text-display-xl {
   font-family: var(--font-display);
   font-size: var(--text-display-xl);
